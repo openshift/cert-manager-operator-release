@@ -62,7 +62,7 @@ TRUST_MANAGER_IMAGE ?= cert-manager-trust-manager
 APPROVER_POLICY_IMAGE ?= cert-manager-approver-policy
 
 ## image version tag for the all images created.
-IMAGE_VERSION ?= v1.21.0
+IMAGE_VERSION ?= v1.21.1
 
 ## args to pass during image build
 IMAGE_BUILD_ARGS ?= --build-arg RELEASE_VERSION=$(release_version) --build-arg COMMIT_SHA=$(commit_sha) --build-arg SOURCE_URL=$(source_url)
