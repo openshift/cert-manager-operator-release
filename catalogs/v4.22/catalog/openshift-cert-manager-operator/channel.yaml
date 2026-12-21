@@ -24,6 +24,7 @@ entries:
   replaces: cert-manager-operator.v1.18.1
   skipRange: '>=1.18.1 <1.19.0'
 - name: cert-manager-operator.v1.19.1
+  ## with every new v1.18 z-stream release, replaces and skipRange must be updated.
   replaces: cert-manager-operator.v1.18.1
   skipRange: '>=1.18.1 <1.19.1'
   skips:
@@ -35,12 +36,8 @@ entries:
   - cert-manager-operator.v1.19.0
   - cert-manager-operator.v1.19.1
 - name: cert-manager-operator.v1.19.3
-  replaces: cert-manager-operator.v1.18.1
-  skipRange: '>=1.18.1 <1.19.3'
-  skips:
-  - cert-manager-operator.v1.19.0
-  - cert-manager-operator.v1.19.1
-  - cert-manager-operator.v1.19.2
+  replaces: cert-manager-operator.v1.19.2
+  skipRange: '>=1.19.2 <1.19.3'
 name: stable-v1.19
 package: openshift-cert-manager-operator
 schema: olm.channel
