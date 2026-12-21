@@ -33,6 +33,15 @@ spec:
     value: []
   pipelineRef:
     name: fbc-build-pipeline
+  taskRunSpecs:
+  - pipelineTaskName: fbc-fips-check-oci-ta
+    stepSpecs:
+    - name: get-unique-related-images
+      computeResources:
+        requests:
+          memory: 12Gi
+        limits:
+          memory: 12Gi
   taskRunTemplate:
     serviceAccountName: build-pipeline-cert-manager-operator-index-4-16
   workspaces:
