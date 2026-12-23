@@ -8,7 +8,7 @@ COPY --chmod=0550 hack/bundle/render_templates.sh /render_templates.sh
 
 # Below image versions are used for replacing the image references in the operator CSV.
 # For image builds through konflux, konflux-bot will update the references.
-ARG CERT_MANAGER_OPERATOR_IMAGE=registry.redhat.io/cert-manager/cert-manager-operator-rhel9:v1.17.3@sha256:08a384e562f13c75de667eda9a0e0b2312e5e0abb35c38a86669537e1cc3de01 \
+ARG CERT_MANAGER_OPERATOR_IMAGE=registry.redhat.io/cert-manager/cert-manager-operator-rhel9:v1.17.4@sha256:7abc49858ea91f0ee118875d8a639736064dcfdb768164575e1429206e79cbaa \
     CERT_MANAGER_WEBHOOK_IMAGE=registry.redhat.io/cert-manager/jetstack-cert-manager-rhel9@sha256:67a3076ae529627d27e72f49244891b44234d378254473127ce5870bfb047fc9 \
     CERT_MANAGER_CA_INJECTOR_IMAGE=registry.redhat.io/cert-manager/jetstack-cert-manager-rhel9@sha256:67a3076ae529627d27e72f49244891b44234d378254473127ce5870bfb047fc9 \
     CERT_MANAGER_CONTROLLER_IMAGE=registry.redhat.io/cert-manager/jetstack-cert-manager-rhel9@sha256:67a3076ae529627d27e72f49244891b44234d378254473127ce5870bfb047fc9 \
